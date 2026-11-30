@@ -1,0 +1,130 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>XP/h do ranking de maior nível</title>
+<style>
+  :root {
+    --bg: #14141b; --panel: #1c1c26; --line: #2a2a38; --text: #e8e8f0; --muted: #9a9ab0;
+    --accent: #7c5cff; --track: #2a2a3a;
+  }
+  * { box-sizing: border-box; }
+  body { margin: 0; background: var(--bg); color: var(--text); font: 15px/1.45 "Segoe UI", system-ui, sans-serif; }
+  main { max-width: 880px; margin: 0 auto; padding: 32px 20px 48px; }
+  h1 { font-size: 22px; margin: 0 0 4px; }
+  .status { color: var(--muted); margin: 0 0 20px; }
+  .panel { background: var(--panel); border: 1px solid var(--line); border-radius: 10px; overflow: hidden; }
+  table { width: 100%; border-collapse: collapse; }
+  th, td { padding: 9px 12px; text-align: left; white-space: nowrap; }
+  th { color: var(--muted); font-weight: 600; font-size: 13px; border-bottom: 1px solid var(--line); }
+  tr + tr td { border-top: 1px solid var(--line); }
+  td.num, th.num { text-align: right; font-variant-numeric: tabular-nums; }
+  td.nick { overflow: hidden; text-overflow: ellipsis; max-width: 220px; }
+  td.bar { width: 34%; }
+  .track { height: 8px; border-radius: 4px; background: var(--track); }
+  .fill { height: 100%; border-radius: 4px; background: var(--accent); }
+  .empty { padding: 28px 16px; color: var(--muted); text-align: center; }
+  .note { color: var(--muted); font-size: 13px; margin-top: 14px; }
+  @media (max-width: 640px) { .hide-sm { display: none; } td.bar { width: 25%; } }
+</style>
+</head>
+<body>
+<main>
+  <h1>XP/h do ranking de maior nível</h1>
+  <p class="status" id="status">Carregando…</p>
+  <div class="panel" id="panel"></div>
+  <p class="note">Estimativa a partir das leituras do ranking de maior nível, uma por minuto, nas últimas 60 leituras. Quem aparece por menos de 10 minutos fica de fora.</p>
+</main>
+<script>
+  const DATA = 'https://raw.githubusercontent.com/lucasveloso/caseirinho-xph/dados/top.json';
+  const br = new Intl.NumberFormat('pt-BR');
+
+  // Mesma forma curta do Caseirinho: cortada, não arredondada.
+  function compact(n) {
+    const units = [[1e12, 'tri'], [1e9, 'bi'], [1e6, 'mi']];
+    for (const [size, name] of units) {
+      if (Math.abs(n) >= size) {
+        const v = Math.trunc(n / size * 100) / 100;
+        return `${v.toLocaleString('pt-BR', { maximumFractionDigits: 2 })} ${name}`;
+      }
+    }
+    return br.format(n);
+  }
+
+  function moment(ms) {
+    const d = new Date(ms);
+    const today = new Date().toDateString() === d.toDateString();
+    const time = d.toLocaleTimeString('pt-BR', { hour: '2-digit', minute: '2-digit' });
+    return today ? time : `${d.toLocaleDateString('pt-BR', { day: '2-digit', month: '2-digit' })} ${time}`;
+  }
+
+  function cell(tag, text, cls, title) {
+    const el = document.createElement(tag);
+    if (cls) el.className = cls;
+    if (text !== undefined) el.textContent = text;
+    if (title) el.title = title;
+    return el;
+  }
+
+  function render(data) {
+    const panel = document.getElementById('panel');
+    panel.replaceChildren();
+    const status = document.getElementById('status');
+    const top = Array.isArray(data.top) ? data.top : [];
+    status.textContent = data.atualizadoEm
+      ? `Atualizado às ${moment(data.atualizadoEm)}` + (data.de && data.ate ? ` · leituras de ${moment(data.de)} a ${moment(data.ate)}` : '')
+      : 'Ainda sem leitura publicada.';
+    if (data.atualizadoEm && Date.now() - data.atualizadoEm > 30 * 60 * 1000)
+      status.textContent += ' · a leitura está parada';
+
+    if (top.length === 0) {
+      panel.append(cell('div', 'Nenhum jogador no top ainda.', 'empty'));
+      return;
+    }
+
+    const best = top[0].xph || 1;
+    const table = document.createElement('table');
+    const head = document.createElement('tr');
+    head.append(cell('th', '#', 'num'), cell('th', 'Jogador'), cell('th', 'Nível', 'num'),
+      cell('th', 'Rank', 'num hide-sm'), cell('th', 'XP/h', 'num'), cell('th', ''), cell('th', 'Medido', 'num hide-sm'));
+    table.append(head);
+
+    for (const r of top) {
+      const tr = document.createElement('tr');
+      const levels = r.niveis === 1 ? '+1 nível' : `+${r.niveis} níveis`;
+      const share = Math.max(0, Math.min(1, r.xph / best));
+      const bar = cell('td', undefined, 'bar', `${Math.round(share * 100)}% do XP/h do 1º`);
+      const track = cell('div', undefined, 'track');
+      const fill = cell('div', undefined, 'fill');
+      fill.style.width = `${share * 100}%`;
+      track.append(fill);
+      bar.append(track);
+      tr.append(
+        cell('td', r.lugar, 'num'),
+        cell('td', r.nick, 'nick', r.nick),
+        cell('td', br.format(r.nivel), 'num', `${levels} na janela`),
+        cell('td', `${r.rank}º`, 'num hide-sm'),
+        cell('td', compact(r.xph), 'num', `${br.format(r.xph)} XP/h\n${br.format(r.ganho)} XP ganhos`),
+        bar,
+        cell('td', `${br.format(r.minutos)} min`, 'num hide-sm'));
+      table.append(tr);
+    }
+    panel.append(table);
+  }
+
+  async function load() {
+    try {
+      const response = await fetch(`${DATA}?t=${Date.now()}`, { cache: 'no-store' });
+      if (!response.ok) throw new Error(response.status);
+      render(await response.json());
+    } catch {
+      document.getElementById('status').textContent = 'Não deu para carregar o top agora. Tentando de novo em 1 minuto.';
+    }
+  }
+
+  load();
+  setInterval(load, 60 * 1000);
+</script>
+</body>
+</html>
