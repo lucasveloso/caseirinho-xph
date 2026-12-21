@@ -1,7 +1,7 @@
 {
-  "atualizadoEm": 1797857105427,
-  "de": 1797853565708,
-  "ate": 1797857105420,
+  "atualizadoEm": 1797857704625,
+  "de": 1797854165659,
+  "ate": 1797857704616,
   "leituras": 60,
   "mudancas": 27,
   "intervaloSegundos": 120,
@@ -9,252 +9,252 @@
     {
       "lugar": 1,
       "nick": "cogu",
-      "nivel": 12529,
+      "nivel": 12530,
       "rank": 3,
-      "xph": 32894177541,
-      "ganho": 30156039408,
-      "niveis": 3,
-      "minutos": 55
+      "xph": 32007434420,
+      "ganho": 30411599064,
+      "niveis": 4,
+      "minutos": 57
     },
     {
       "lugar": 2,
       "nick": "Bezeno",
-      "nivel": 13405,
+      "nivel": 13406,
       "rank": 1,
-      "xph": 32270536636,
-      "ganho": 29584310880,
-      "niveis": 3,
-      "minutos": 55
+      "xph": 31636827521,
+      "ganho": 30059469984,
+      "niveis": 4,
+      "minutos": 57
     },
     {
       "lugar": 3,
       "nick": "SrErva",
       "nivel": 12098,
       "rank": 5,
-      "xph": 30892143623,
-      "ganho": 28320656424,
+      "xph": 30014610963,
+      "ganho": 28518134340,
       "niveis": 4,
-      "minutos": 55
+      "minutos": 57
     },
     {
       "lugar": 4,
       "nick": "joaogotty",
-      "nivel": 12472,
+      "nivel": 12473,
       "rank": 4,
-      "xph": 30407113679,
-      "ganho": 27876000768,
+      "xph": 29481665390,
+      "ganho": 28011760512,
       "niveis": 4,
-      "minutos": 55
+      "minutos": 57
     },
     {
       "lugar": 5,
       "nick": "Takemori",
-      "nivel": 12608,
+      "nivel": 12609,
       "rank": 2,
-      "xph": 29518594123,
-      "ganho": 27061442304,
+      "xph": 28838688843,
+      "ganho": 27400841664,
       "niveis": 3,
-      "minutos": 55
+      "minutos": 57
     },
     {
       "lugar": 6,
       "nick": "Dersin2k",
-      "nivel": 10911,
+      "nivel": 10912,
       "rank": 15,
-      "xph": 26824720283,
-      "ganho": 24591808716,
+      "xph": 26591355945,
+      "ganho": 25265556900,
       "niveis": 4,
-      "minutos": 55
+      "minutos": 57
     },
     {
       "lugar": 7,
       "nick": "tftoddy",
-      "nivel": 10818,
+      "nivel": 10819,
       "rank": 17,
-      "xph": 25190148286,
-      "ganho": 23093299824,
+      "xph": 24757469328,
+      "ganho": 23523104700,
       "niveis": 4,
-      "minutos": 55
+      "minutos": 57
     },
     {
       "lugar": 8,
-      "nick": "aXt",
-      "nivel": 11633,
-      "rank": 6,
-      "xph": 23715011219,
-      "ganho": 21740954368,
-      "niveis": 3,
-      "minutos": 55
+      "nick": "xrK",
+      "nivel": 10985,
+      "rank": 13,
+      "xph": 23290039379,
+      "ganho": 22128838272,
+      "niveis": 4,
+      "minutos": 57
     },
     {
       "lugar": 9,
-      "nick": "takitos",
-      "nivel": 10784,
-      "rank": 18,
-      "xph": 23618931793,
-      "ganho": 21652872672,
-      "niveis": 4,
-      "minutos": 55
+      "nick": "aXt",
+      "nivel": 11634,
+      "rank": 6,
+      "xph": 23233269785,
+      "ganho": 22074899112,
+      "niveis": 3,
+      "minutos": 57
     },
     {
       "lugar": 10,
-      "nick": "xrK",
-      "nivel": 10984,
-      "rank": 13,
-      "xph": 23595130420,
-      "ganho": 21631052544,
-      "niveis": 4,
-      "minutos": 55
-    },
-    {
-      "lugar": 11,
       "nick": "ColoDoCapeta",
       "nivel": 10293,
       "rank": 28,
-      "xph": 23375866461,
-      "ganho": 21430040296,
+      "xph": 23027236616,
+      "ganho": 21879138400,
       "niveis": 4,
-      "minutos": 55
+      "minutos": 57
+    },
+    {
+      "lugar": 11,
+      "nick": "Wienen",
+      "nivel": 10957,
+      "rank": 14,
+      "xph": 22556805388,
+      "ganho": 21432162060,
+      "niveis": 4,
+      "minutos": 57
     },
     {
       "lugar": 12,
-      "nick": "Wienen",
-      "nivel": 10956,
-      "rank": 14,
-      "xph": 22845994648,
-      "ganho": 20944275444,
+      "nick": "Danzig",
+      "nivel": 11222,
+      "rank": 9,
+      "xph": 21948272898,
+      "ganho": 20853969948,
       "niveis": 3,
-      "minutos": 55
+      "minutos": 57
     },
     {
       "lugar": 13,
       "nick": "yetz",
       "nivel": 11143,
       "rank": 10,
-      "xph": 22609650527,
-      "ganho": 20727604800,
+      "xph": 21851635588,
+      "ganho": 20762150808,
       "niveis": 3,
-      "minutos": 55
+      "minutos": 57
     },
     {
       "lugar": 14,
-      "nick": "Danzig",
-      "nivel": 11222,
-      "rank": 9,
-      "xph": 22448671907,
-      "ganho": 20580026172,
-      "niveis": 4,
-      "minutos": 55
+      "nick": "takitos",
+      "nivel": 10784,
+      "rank": 18,
+      "xph": 21632008331,
+      "ganho": 20553473786,
+      "niveis": 3,
+      "minutos": 57
     },
     {
       "lugar": 15,
       "nick": "quioca",
       "nivel": 10047,
       "rank": 32,
-      "xph": 22098399704,
-      "ganho": 20258910912,
+      "xph": 21566506615,
+      "ganho": 20491237872,
       "niveis": 4,
-      "minutos": 55
+      "minutos": 57
     },
     {
       "lugar": 16,
       "nick": "Benzaquen",
       "nivel": 10577,
       "rank": 23,
-      "xph": 22006726513,
-      "ganho": 20174868672,
-      "niveis": 4,
-      "minutos": 55
+      "xph": 21488047642,
+      "ganho": 20416690728,
+      "niveis": 3,
+      "minutos": 57
     },
     {
       "lugar": 17,
       "nick": "VITTAO_ESCOBAR",
-      "nivel": 10087,
+      "nivel": 10088,
       "rank": 30,
-      "xph": 20650147481,
-      "ganho": 18931212384,
-      "niveis": 3,
-      "minutos": 55
+      "xph": 20360925008,
+      "ganho": 19345764480,
+      "niveis": 4,
+      "minutos": 57
     },
     {
       "lugar": 18,
       "nick": "Piaizera",
-      "nivel": 10404,
+      "nivel": 10405,
       "rank": 26,
-      "xph": 20604861047,
-      "ganho": 18889695630,
-      "niveis": 3,
-      "minutos": 55
+      "xph": 20126505464,
+      "ganho": 19123032690,
+      "niveis": 4,
+      "minutos": 57
     },
     {
       "lugar": 19,
       "nick": "LND888",
-      "nivel": 10680,
+      "nivel": 10681,
       "rank": 21,
-      "xph": 20122588969,
-      "ganho": 18447568272,
+      "xph": 19536792329,
+      "ganho": 18562721632,
       "niveis": 3,
-      "minutos": 55
+      "minutos": 57
     },
     {
       "lugar": 20,
       "nick": "kogreq",
       "nivel": 9790,
       "rank": 37,
-      "xph": 19111694244,
-      "ganho": 17520821248,
-      "niveis": 4,
-      "minutos": 55
+      "xph": 18633918454,
+      "ganho": 17704863488,
+      "niveis": 3,
+      "minutos": 57
     },
     {
       "lugar": 21,
       "nick": "zlittlex",
       "nivel": 10831,
       "rank": 16,
-      "xph": 18973594676,
-      "ganho": 17394217200,
+      "xph": 18619529182,
+      "ganho": 17691191640,
       "niveis": 3,
-      "minutos": 55
+      "minutos": 57
     },
     {
       "lugar": 22,
-      "nick": "Apze",
-      "nivel": 11093,
-      "rank": 11,
-      "xph": 18854597912,
-      "ganho": 17285125824,
-      "niveis": 3,
-      "minutos": 55
-    },
-    {
-      "lugar": 23,
       "nick": "Soshinmaru",
       "nivel": 10743,
       "rank": 20,
-      "xph": 18414634360,
-      "ganho": 16881785196,
+      "xph": 18272207486,
+      "ganho": 17361186804,
       "niveis": 3,
-      "minutos": 55
+      "minutos": 57
     },
     {
-      "lugar": 24,
+      "lugar": 23,
       "nick": "braaasj",
       "nivel": 11257,
       "rank": 8,
-      "xph": 17816999168,
-      "ganho": 16333897644,
-      "niveis": 3,
-      "minutos": 55
+      "xph": 17659529918,
+      "ganho": 16779056280,
+      "niveis": 2,
+      "minutos": 57
+    },
+    {
+      "lugar": 24,
+      "nick": "willdza",
+      "nivel": 9446,
+      "rank": 52,
+      "xph": 17364304004,
+      "ganho": 16498549820,
+      "niveis": 4,
+      "minutos": 57
     },
     {
       "lugar": 25,
-      "nick": "willdza",
-      "nivel": 9445,
-      "rank": 52,
-      "xph": 17445260622,
-      "ganho": 15993102918,
-      "niveis": 4,
-      "minutos": 55
+      "nick": "Eduu",
+      "nivel": 10424,
+      "rank": 25,
+      "xph": 16349976344,
+      "ganho": 15534794784,
+      "niveis": 3,
+      "minutos": 57
     }
   ]
 }
