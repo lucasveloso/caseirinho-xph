@@ -1,260 +1,260 @@
 {
-  "atualizadoEm": 1798441001332,
-  "de": 1798437461780,
-  "ate": 1798441001327,
+  "atualizadoEm": 1798441601382,
+  "de": 1798438061323,
+  "ate": 1798441601375,
   "leituras": 60,
-  "mudancas": 27,
+  "mudancas": 28,
   "intervaloSegundos": 120,
   "top": [
     {
       "lugar": 1,
       "nick": "Bezeno",
-      "nivel": 14454,
+      "nivel": 14456,
       "rank": 1,
-      "xph": 96537570976,
-      "ganho": 90101640042,
-      "niveis": 9,
-      "minutos": 56
+      "xph": 100386776090,
+      "ganho": 97035583317,
+      "niveis": 10,
+      "minutos": 58
     },
     {
       "lugar": 2,
       "nick": "cogu",
-      "nivel": 13634,
+      "nivel": 13635,
       "rank": 2,
-      "xph": 70677503858,
-      "ganho": 65965602276,
+      "xph": 72586069280,
+      "ganho": 70162942248,
       "niveis": 7,
-      "minutos": 56
+      "minutos": 58
     },
     {
       "lugar": 3,
       "nick": "joaogotty",
-      "nivel": 13477,
+      "nivel": 13479,
       "rank": 4,
-      "xph": 66655195290,
-      "ganho": 62211451482,
-      "niveis": 7,
-      "minutos": 56
+      "xph": 68144313381,
+      "ganho": 65869464647,
+      "niveis": 8,
+      "minutos": 58
     },
     {
       "lugar": 4,
-      "nick": "MarioHBS",
-      "nivel": 11531,
-      "rank": 24,
-      "xph": 64542496650,
-      "ganho": 60239601450,
-      "niveis": 9,
-      "minutos": 56
+      "nick": "Takemori",
+      "nivel": 13608,
+      "rank": 3,
+      "xph": 66395684888,
+      "ganho": 64179210288,
+      "niveis": 7,
+      "minutos": 58
     },
     {
       "lugar": 5,
       "nick": "BiscoitaoKICK",
-      "nivel": 12104,
+      "nivel": 12105,
       "rank": 12,
-      "xph": 64303612975,
-      "ganho": 60016643583,
-      "niveis": 9,
-      "minutos": 56
+      "xph": 66160794493,
+      "ganho": 63952161195,
+      "niveis": 8,
+      "minutos": 58
     },
     {
       "lugar": 6,
-      "nick": "Takemori",
-      "nivel": 13606,
-      "rank": 3,
-      "xph": 64195494248,
-      "ganho": 59915732875,
-      "niveis": 6,
-      "minutos": 56
+      "nick": "MarioHBS",
+      "nivel": 11533,
+      "rank": 24,
+      "xph": 66153035075,
+      "ganho": 63944660808,
+      "niveis": 10,
+      "minutos": 58
     },
     {
       "lugar": 7,
       "nick": "LND888",
-      "nivel": 11930,
+      "nivel": 11931,
       "rank": 18,
-      "xph": 62848148031,
-      "ganho": 58658211036,
+      "xph": 64430268811,
+      "ganho": 62279405325,
       "niveis": 9,
-      "minutos": 56
+      "minutos": 58
     },
     {
       "lugar": 8,
       "nick": "Dersin2k",
-      "nivel": 12070,
+      "nivel": 12071,
       "rank": 13,
-      "xph": 61516633366,
-      "ganho": 57415465296,
+      "xph": 63928277412,
+      "ganho": 61794171810,
       "niveis": 8,
-      "minutos": 56
+      "minutos": 58
     },
     {
       "lugar": 9,
-      "nick": "Palomo",
-      "nivel": 10854,
-      "rank": 39,
-      "xph": 61048118023,
-      "ganho": 56978184760,
-      "niveis": 9,
-      "minutos": 56
+      "nick": "VITTAO_ESCOBAR",
+      "nivel": 11347,
+      "rank": 27,
+      "xph": 63340932308,
+      "ganho": 61226433936,
+      "niveis": 10,
+      "minutos": 58
     },
     {
       "lugar": 10,
-      "nick": "VITTAO_ESCOBAR",
-      "nivel": 11345,
-      "rank": 27,
-      "xph": 60866945466,
-      "ganho": 56809090548,
-      "niveis": 9,
-      "minutos": 56
+      "nick": "Palomo",
+      "nivel": 10856,
+      "rank": 39,
+      "xph": 62001422909,
+      "ganho": 59931641126,
+      "niveis": 10,
+      "minutos": 58
     },
     {
       "lugar": 11,
       "nick": "Elisis",
-      "nivel": 10846,
+      "nivel": 10848,
       "rank": 40,
-      "xph": 59298493436,
-      "ganho": 55345203495,
-      "niveis": 9,
-      "minutos": 56
+      "xph": 61534227863,
+      "ganho": 59480042364,
+      "niveis": 10,
+      "minutos": 58
     },
     {
       "lugar": 12,
       "nick": "yetz",
-      "nivel": 12320,
+      "nivel": 12322,
       "rank": 7,
-      "xph": 57922658321,
-      "ganho": 54061092045,
-      "niveis": 7,
-      "minutos": 56
+      "xph": 60258907078,
+      "ganho": 58247295372,
+      "niveis": 8,
+      "minutos": 58
     },
     {
       "lugar": 13,
       "nick": "aXt",
-      "nivel": 12738,
+      "nivel": 12740,
       "rank": 6,
-      "xph": 57895141619,
-      "ganho": 54035409816,
-      "niveis": 6,
-      "minutos": 56
+      "xph": 59435262405,
+      "ganho": 57451146273,
+      "niveis": 7,
+      "minutos": 58
     },
     {
       "lugar": 14,
-      "nick": "ColoDoCapeta",
-      "nivel": 11552,
-      "rank": 23,
-      "xph": 56794473527,
-      "ganho": 53008120656,
-      "niveis": 8,
-      "minutos": 56
+      "nick": "quioca",
+      "nivel": 11302,
+      "rank": 29,
+      "xph": 58433394029,
+      "ganho": 56482723080,
+      "niveis": 9,
+      "minutos": 58
     },
     {
       "lugar": 15,
-      "nick": "quioca",
-      "nivel": 11300,
-      "rank": 29,
-      "xph": 56464274489,
-      "ganho": 52699935204,
+      "nick": "lukin07",
+      "nivel": 11285,
+      "rank": 30,
+      "xph": 57728016256,
+      "ganho": 55800892800,
       "niveis": 8,
-      "minutos": 56
+      "minutos": 58
     },
     {
       "lugar": 16,
-      "nick": "lukin07",
-      "nivel": 11284,
-      "rank": 30,
-      "xph": 55340228183,
-      "ganho": 51650826400,
+      "nick": "ColoDoCapeta",
+      "nivel": 11554,
+      "rank": 23,
+      "xph": 57389435312,
+      "ganho": 55473614640,
       "niveis": 9,
-      "minutos": 56
+      "minutos": 58
     },
     {
       "lugar": 17,
       "nick": "kng_babayaga",
-      "nivel": 10514,
+      "nivel": 10516,
       "rank": 48,
-      "xph": 54719276430,
-      "ganho": 51071272028,
-      "niveis": 9,
-      "minutos": 56
+      "xph": 56728733215,
+      "ganho": 54834968636,
+      "niveis": 10,
+      "minutos": 58
     },
     {
       "lugar": 18,
       "nick": "takitos",
-      "nivel": 11971,
+      "nivel": 11972,
       "rank": 16,
-      "xph": 54687620817,
-      "ganho": 51041726820,
+      "xph": 56235440676,
+      "ganho": 54358143588,
       "niveis": 7,
-      "minutos": 56
+      "minutos": 58
     },
     {
       "lugar": 19,
       "nick": "Yalph",
-      "nivel": 11427,
+      "nivel": 11428,
       "rank": 25,
-      "xph": 53963175886,
-      "ganho": 50365578914,
+      "xph": 55322682630,
+      "ganho": 53475855972,
       "niveis": 8,
-      "minutos": 56
+      "minutos": 58
     },
     {
       "lugar": 20,
       "nick": "Danzig",
-      "nivel": 12014,
-      "rank": 15,
-      "xph": 53428183205,
-      "ganho": 49866252927,
-      "niveis": 7,
-      "minutos": 56
+      "nivel": 12016,
+      "rank": 14,
+      "xph": 55011846905,
+      "ganho": 53175396817,
+      "niveis": 8,
+      "minutos": 58
     },
     {
       "lugar": 21,
-      "nick": "willdza",
-      "nivel": 10692,
-      "rank": 43,
-      "xph": 52675004588,
-      "ganho": 49163286942,
-      "niveis": 9,
-      "minutos": 56
+      "nick": "Soshinmaru",
+      "nivel": 11804,
+      "rank": 19,
+      "xph": 54485165747,
+      "ganho": 52666297757,
+      "niveis": 8,
+      "minutos": 58
     },
     {
       "lugar": 22,
       "nick": "Benzaquen",
-      "nivel": 11775,
+      "nivel": 11776,
       "rank": 20,
-      "xph": 52639451482,
-      "ganho": 49130104077,
+      "xph": 53988579887,
+      "ganho": 52186289328,
       "niveis": 7,
-      "minutos": 56
+      "minutos": 58
     },
     {
       "lugar": 23,
-      "nick": "Soshinmaru",
-      "nivel": 11802,
-      "rank": 19,
-      "xph": 52637260636,
-      "ganho": 49128059290,
-      "niveis": 7,
-      "minutos": 56
+      "nick": "willdza",
+      "nivel": 10694,
+      "rank": 43,
+      "xph": 53592158833,
+      "ganho": 51803101924,
+      "niveis": 9,
+      "minutos": 58
     },
     {
       "lugar": 24,
-      "nick": "tftoddy",
-      "nivel": 12016,
-      "rank": 14,
-      "xph": 52050400524,
-      "ganho": 48580323750,
-      "niveis": 7,
-      "minutos": 56
+      "nick": "mecmeno",
+      "nivel": 10938,
+      "rank": 36,
+      "xph": 52992119264,
+      "ganho": 51223093362,
+      "niveis": 8,
+      "minutos": 58
     },
     {
       "lugar": 25,
-      "nick": "madtrax",
-      "nivel": 11193,
-      "rank": 32,
-      "xph": 51731400306,
-      "ganho": 48282590520,
-      "niveis": 8,
-      "minutos": 56
+      "nick": "xrK",
+      "nivel": 12161,
+      "rank": 11,
+      "xph": 52850338796,
+      "ganho": 51086045925,
+      "niveis": 7,
+      "minutos": 58
     }
   ]
 }
